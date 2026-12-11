@@ -1,7 +1,7 @@
 {
   "dealership": "Burrard Acura",
-  "generated_at": "2026-12-10T18:06:29",
-  "vehicle_count": 1150,
+  "generated_at": "2026-12-10T18:19:56",
+  "vehicle_count": 1155,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -6164,20 +6164,8 @@
     },
     {
       "name": "ADX Platinum Elite A-SPEC2026 Acura",
-      "vin": "3HDSA2H76TM100784",
-      "url": "https://willyml1979-dotcom.github.io/burrard-acura-mirror/new/b8e6e642dcdd.html",
-      "condition": "new"
-    },
-    {
-      "name": "ADX Platinum Elite A-SPEC2026 Acura",
       "vin": "3HDSA2H79TM101430",
       "url": "https://willyml1979-dotcom.github.io/burrard-acura-mirror/new/2ed04d62c32d.html",
-      "condition": "new"
-    },
-    {
-      "name": "ADX A-SPEC2026 Acura",
-      "vin": "3HDSA2H52TM101638",
-      "url": "https://willyml1979-dotcom.github.io/burrard-acura-mirror/new/d1a68d906327.html",
       "condition": "new"
     },
     {
@@ -6241,12 +6229,6 @@
       "condition": "new"
     },
     {
-      "name": "ADX Platinum Elite A-SPEC2026 Acura",
-      "vin": "3HDSA2H77TM101457",
-      "url": "https://willyml1979-dotcom.github.io/burrard-acura-mirror/new/97c82b2a46f6.html",
-      "condition": "new"
-    },
-    {
       "name": "ADX A-SPEC2026 Acura",
       "vin": "3HDSA2H51TM101940",
       "url": "https://willyml1979-dotcom.github.io/burrard-acura-mirror/new/f1ffaeb0b9ac.html",
@@ -6272,12 +6254,6 @@
     },
     {
       "name": "ADX Platinum Elite A-SPEC2026 Acura",
-      "vin": "3HDSA2H73TM101732",
-      "url": "https://willyml1979-dotcom.github.io/burrard-acura-mirror/new/9d110600b7c8.html",
-      "condition": "new"
-    },
-    {
-      "name": "ADX Platinum Elite A-SPEC2026 Acura",
       "vin": "3HDSA2H71TM101826",
       "url": "https://willyml1979-dotcom.github.io/burrard-acura-mirror/new/7425777c83b9.html",
       "condition": "new"
@@ -6286,12 +6262,6 @@
       "name": "ADX Platinum Elite A-SPEC2026 Acura",
       "vin": "3HDSA2H75TM101831",
       "url": "https://willyml1979-dotcom.github.io/burrard-acura-mirror/new/577780b4b530.html",
-      "condition": "new"
-    },
-    {
-      "name": "ADX A-SPEC2026 Acura",
-      "vin": "3HDSA2H55TM102332",
-      "url": "https://willyml1979-dotcom.github.io/burrard-acura-mirror/new/9bfebc6f8f15.html",
       "condition": "new"
     },
     {
@@ -6356,12 +6326,6 @@
     },
     {
       "name": "ADX A-SPEC2026 Acura",
-      "vin": "3HDSA2H51TM103140",
-      "url": "https://willyml1979-dotcom.github.io/burrard-acura-mirror/new/7ff49c4ea2d7.html",
-      "condition": "new"
-    },
-    {
-      "name": "ADX A-SPEC2026 Acura",
       "vin": "3HDSA2H53TM103186",
       "url": "https://willyml1979-dotcom.github.io/burrard-acura-mirror/new/e1d78857b1a6.html",
       "condition": "new"
@@ -6388,12 +6352,6 @@
       "name": "ADX A-SPEC2026 Acura",
       "vin": "3HDSA2H55TM102699",
       "url": "https://willyml1979-dotcom.github.io/burrard-acura-mirror/new/78550fb75bb1.html",
-      "condition": "new"
-    },
-    {
-      "name": "ADX Platinum Elite A-SPEC2026 Acura",
-      "vin": "3HDSA2H75TM102879",
-      "url": "https://willyml1979-dotcom.github.io/burrard-acura-mirror/new/2df8efe3455b.html",
       "condition": "new"
     },
     {
@@ -6542,6 +6500,12 @@
     },
     {
       "name": "ADX Platinum Elite A-SPEC2026 Acura",
+      "vin": "3HDSA2H76TM103801",
+      "url": "https://willyml1979-dotcom.github.io/burrard-acura-mirror/new/3f983a81c9d6.html",
+      "condition": "new"
+    },
+    {
+      "name": "ADX Platinum Elite A-SPEC2026 Acura",
       "vin": "3HDSA2H78TM104111",
       "url": "https://willyml1979-dotcom.github.io/burrard-acura-mirror/new/0e26f813cf4d.html",
       "condition": "new"
@@ -6549,7 +6513,7 @@
     {
       "name": "ADX Platinum Elite A-SPEC2026 Acura",
       "vin": "3HDSA2H74TM104123",
-      "url": "https://willyml1979-dotcom.github.io/burrard-acura-mirror/new/c76660363c68.html",
+      "url": "https://willyml1979-dotcom.github.io/burrard-acura-mirror/new/3acd6bcec760.html",
       "condition": "new"
     },
     {
@@ -6608,6 +6572,12 @@
     },
     {
       "name": "ADX A-SPEC2026 Acura",
+      "vin": "3HDSA2H56TM104400",
+      "url": "https://willyml1979-dotcom.github.io/burrard-acura-mirror/new/d4c58445d432.html",
+      "condition": "new"
+    },
+    {
+      "name": "ADX A-SPEC2026 Acura",
       "vin": "3HDSA2H50TM104280",
       "url": "https://willyml1979-dotcom.github.io/burrard-acura-mirror/new/72647b84e6fa.html",
       "condition": "new"
@@ -6644,6 +6614,12 @@
     },
     {
       "name": "ADX A-SPEC2026 Acura",
+      "vin": "3HDSA2H58TM104320",
+      "url": "https://willyml1979-dotcom.github.io/burrard-acura-mirror/new/c357627ed188.html",
+      "condition": "new"
+    },
+    {
+      "name": "ADX A-SPEC2026 Acura",
       "vin": "3HDSA2H57TM104454",
       "url": "https://willyml1979-dotcom.github.io/burrard-acura-mirror/new/91771ced6132.html",
       "condition": "new"
@@ -6652,6 +6628,12 @@
       "name": "ADX Platinum Elite A-SPEC2026 Acura",
       "vin": "3HDSA2H77TM104410",
       "url": "https://willyml1979-dotcom.github.io/burrard-acura-mirror/new/c63dfbd70868.html",
+      "condition": "new"
+    },
+    {
+      "name": "ADX Platinum Elite A-SPEC2026 Acura",
+      "vin": "3HDSA2H74TM104686",
+      "url": "https://willyml1979-dotcom.github.io/burrard-acura-mirror/new/ef9b6e79a47f.html",
       "condition": "new"
     },
     {
@@ -6664,6 +6646,18 @@
       "name": "ADX Platinum Elite A-SPEC2026 Acura",
       "vin": "3HDSA2H77TM104679",
       "url": "https://willyml1979-dotcom.github.io/burrard-acura-mirror/new/2032b27ae75e.html",
+      "condition": "new"
+    },
+    {
+      "name": "ADX A-SPEC2026 Acura",
+      "vin": "3HDSA2H57TM104714",
+      "url": "https://willyml1979-dotcom.github.io/burrard-acura-mirror/new/6d39e19a8d22.html",
+      "condition": "new"
+    },
+    {
+      "name": "ADX A-SPEC2026 Acura",
+      "vin": "3HDSA2H59TM104908",
+      "url": "https://willyml1979-dotcom.github.io/burrard-acura-mirror/new/8a8aaf1ed4d9.html",
       "condition": "new"
     },
     {
@@ -6745,6 +6739,12 @@
       "condition": "new"
     },
     {
+      "name": "Integra Elite A-Spec CVT2026 Acura",
+      "vin": "19UDE4H67TA800992",
+      "url": "https://willyml1979-dotcom.github.io/burrard-acura-mirror/new/bc7929659717.html",
+      "condition": "new"
+    },
+    {
       "name": "MDX A-SPEC2026 Acura",
       "vin": "5J8YE1H0XTL800744",
       "url": "https://willyml1979-dotcom.github.io/burrard-acura-mirror/new/8fca103b7beb.html",
@@ -6754,12 +6754,6 @@
       "name": "MDX A-SPEC2026 Acura",
       "vin": "5J8YE1H03TL800214",
       "url": "https://willyml1979-dotcom.github.io/burrard-acura-mirror/new/67f62370d474.html",
-      "condition": "new"
-    },
-    {
-      "name": "MDX Type S Ultra2026 Acura",
-      "vin": "5J8YD8H86TL800032",
-      "url": "https://willyml1979-dotcom.github.io/burrard-acura-mirror/new/51bee185bdb4.html",
       "condition": "new"
     },
     {
@@ -6787,12 +6781,6 @@
       "condition": "new"
     },
     {
-      "name": "MDX A-SPEC2026 Acura",
-      "vin": "5J8YE1H01TL803127",
-      "url": "https://willyml1979-dotcom.github.io/burrard-acura-mirror/new/1d1314448f52.html",
-      "condition": "new"
-    },
-    {
       "name": "MDX Type S Ultra2026 Acura",
       "vin": "5J8YD8H89TL800218",
       "url": "https://willyml1979-dotcom.github.io/burrard-acura-mirror/new/2c084d084a28.html",
@@ -6805,21 +6793,9 @@
       "condition": "new"
     },
     {
-      "name": "MDX Platinum Elite2026 Acura",
-      "vin": "5J8YE1H9XTL803772",
-      "url": "https://willyml1979-dotcom.github.io/burrard-acura-mirror/new/0df0dbd6e943.html",
-      "condition": "new"
-    },
-    {
       "name": "MDX A-SPEC2026 Acura",
       "vin": "5J8YE1H06TL803558",
       "url": "https://willyml1979-dotcom.github.io/burrard-acura-mirror/new/bb5d6eb1ad4a.html",
-      "condition": "new"
-    },
-    {
-      "name": "MDX Platinum Elite2026 Acura",
-      "vin": "5J8YE1H93TL804018",
-      "url": "https://willyml1979-dotcom.github.io/burrard-acura-mirror/new/2f507d5bf74a.html",
       "condition": "new"
     },
     {
@@ -6877,15 +6853,15 @@
       "condition": "new"
     },
     {
-      "name": "MDX Platinum Elite2026 Acura",
-      "vin": "5J8YE1H90TL805658",
-      "url": "https://willyml1979-dotcom.github.io/burrard-acura-mirror/new/359bb5193eca.html",
-      "condition": "new"
-    },
-    {
       "name": "MDX A-SPEC2026 Acura",
       "vin": "5J8YE1H01TL805489",
       "url": "https://willyml1979-dotcom.github.io/burrard-acura-mirror/new/8be594744c9b.html",
+      "condition": "new"
+    },
+    {
+      "name": "MDX Platinum Elite2026 Acura",
+      "vin": "5J8YE1H9XTL805649",
+      "url": "https://willyml1979-dotcom.github.io/burrard-acura-mirror/new/a8fa8c50df78.html",
       "condition": "new"
     },
     {
@@ -6898,6 +6874,12 @@
       "name": "MDX A-SPEC2026 Acura",
       "vin": "5J8YE1H01TL805606",
       "url": "https://willyml1979-dotcom.github.io/burrard-acura-mirror/new/eedd84d4bad2.html",
+      "condition": "new"
+    },
+    {
+      "name": "MDX A-SPEC2026 Acura",
+      "vin": "5J8YE1H02TL805629",
+      "url": "https://willyml1979-dotcom.github.io/burrard-acura-mirror/new/0876c2aa861f.html",
       "condition": "new"
     },
     {
@@ -6925,15 +6907,15 @@
       "condition": "new"
     },
     {
-      "name": "MDX Platinum Elite2026 Acura",
-      "vin": "5J8YE1H92TL806178",
-      "url": "https://willyml1979-dotcom.github.io/burrard-acura-mirror/new/567f66760ada.html",
+      "name": "MDX Type S Ultra2026 Acura",
+      "vin": "5J8YD8H85TL800510",
+      "url": "https://willyml1979-dotcom.github.io/burrard-acura-mirror/new/a5caaa4dc9d2.html",
       "condition": "new"
     },
     {
       "name": "MDX Platinum Elite2026 Acura",
-      "vin": "5J8YE1H98TL806069",
-      "url": "https://willyml1979-dotcom.github.io/burrard-acura-mirror/new/da1ad64933b2.html",
+      "vin": "5J8YE1H92TL806178",
+      "url": "https://willyml1979-dotcom.github.io/burrard-acura-mirror/new/7af962f40213.html",
       "condition": "new"
     },
     {
@@ -6945,7 +6927,61 @@
     {
       "name": "MDX A-SPEC2026 Acura",
       "vin": "5J8YE1H03TL805607",
-      "url": "https://willyml1979-dotcom.github.io/burrard-acura-mirror/new/4da7b233bd72.html",
+      "url": "https://willyml1979-dotcom.github.io/burrard-acura-mirror/new/320d662e4c92.html",
+      "condition": "new"
+    },
+    {
+      "name": "MDX Type S Ultra2026 Acura",
+      "vin": "5J8YD8H8XTL800440",
+      "url": "https://willyml1979-dotcom.github.io/burrard-acura-mirror/new/ada8e628b524.html",
+      "condition": "new"
+    },
+    {
+      "name": "MDX Platinum Elite2026 Acura",
+      "vin": "5J8YE1H99TL804539",
+      "url": "https://willyml1979-dotcom.github.io/burrard-acura-mirror/new/7c9013ed3f98.html",
+      "condition": "new"
+    },
+    {
+      "name": "MDX Platinum Elite2026 Acura",
+      "vin": "5J8YE1H9XTL806123",
+      "url": "https://willyml1979-dotcom.github.io/burrard-acura-mirror/new/9f332f73632c.html",
+      "condition": "new"
+    },
+    {
+      "name": "MDX Type S Ultra2026 Acura",
+      "vin": "5J8YD8H81TL800438",
+      "url": "https://willyml1979-dotcom.github.io/burrard-acura-mirror/new/a058e0c64364.html",
+      "condition": "new"
+    },
+    {
+      "name": "MDX Platinum Elite2026 Acura",
+      "vin": "5J8YE1H94TL806134",
+      "url": "https://willyml1979-dotcom.github.io/burrard-acura-mirror/new/ba0226e68d0b.html",
+      "condition": "new"
+    },
+    {
+      "name": "MDX A-SPEC2026 Acura",
+      "vin": "5J8YE1H02TL805999",
+      "url": "https://willyml1979-dotcom.github.io/burrard-acura-mirror/new/9470db8ded37.html",
+      "condition": "new"
+    },
+    {
+      "name": "MDX Type S Ultra2026 Acura",
+      "vin": "5J8YD8H88TL800484",
+      "url": "https://willyml1979-dotcom.github.io/burrard-acura-mirror/new/6527438890be.html",
+      "condition": "new"
+    },
+    {
+      "name": "MDX Type S Ultra2026 Acura",
+      "vin": "5J8YD8H8XTL800485",
+      "url": "https://willyml1979-dotcom.github.io/burrard-acura-mirror/new/f816c6323727.html",
+      "condition": "new"
+    },
+    {
+      "name": "MDX Platinum Elite2026 Acura",
+      "vin": "5J8YE1H98TL805875",
+      "url": "https://willyml1979-dotcom.github.io/burrard-acura-mirror/new/a8a30a8c9ac0.html",
       "condition": "new"
     },
     {
@@ -6964,12 +7000,6 @@
       "name": "RDX A-SPEC2026 Acura",
       "vin": "5J8TC2H64TL801592",
       "url": "https://willyml1979-dotcom.github.io/burrard-acura-mirror/new/b8d97394b6d2.html",
-      "condition": "new"
-    },
-    {
-      "name": "RDX Platinum Elite A-SPEC2026 Acura",
-      "vin": "5J8TC2H87TL802592",
-      "url": "https://willyml1979-dotcom.github.io/burrard-acura-mirror/new/03e2848553fd.html",
       "condition": "new"
     },
     {
